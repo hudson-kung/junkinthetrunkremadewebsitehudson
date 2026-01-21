@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Forest green background circle -->
+  <circle cx="16" cy="16" r="15" fill="#33604A"/>
+  
+  <!-- Truck body -->
+  <rect x="4" y="12" width="16" height="8" fill="#2a4d3a" rx="1"/>
+  <rect x="20" y="14" width="6" height="6" fill="#2a4d3a" rx="1"/>
+  
+  <!-- Truck cabin -->
+  <rect x="22" y="10" width="6" height="10" fill="#2a4d3a" rx="1"/>
+  
+  <!-- Window -->
+  <rect x="23" y="11" width="4" height="3" fill="#87ceeb" rx="0.5"/>
+  
+  <!-- Wheels -->
+  <circle cx="8" cy="22" r="2" fill="#333"/>
+  <circle cx="16" cy="22" r="2" fill="#333"/>
+  <circle cx="24" cy="22" r="2" fill="#333"/>
+  
+  <!-- Junk items in truck -->
+  <rect x="6" y="9" width="2" height="3" fill="#8b4513" rx="0.3"/>
+  <rect x="9" y="8" width="3" height="4" fill="#696969" rx="0.3"/>
+  <rect x="13" y="9" width="2" height="3" fill="#a0522d" rx="0.3"/>
+</svg>
